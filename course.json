@@ -1,0 +1,17 @@
+{
+  "title": "Geometry Study Practice",
+  "footer": "© Wayland High School",
+  "start": "u4",
+  "units": [
+    {
+      "id": "u4", "tab": "Unit 4", "name": "Pythagorean theorem & special right triangles", "word": "quiz",
+      "source_docs": "Unit 4 Pythagorean Theorem and SRTs Quiz, Version A (70 points)",
+      "pts": { "g-chain": 16, "g-mc": 12, "g-word": 10, "g-grid": 8, "g-simp": 8, "g-pyth": 6, "g-4545": 6, "g-3060": 4 },
+      "groups": [
+        { "name": "Special right triangles", "ids": ["g-chain", "g-4545", "g-3060"] },
+        { "name": "Pythagorean theorem", "ids": ["g-word", "g-grid", "g-pyth"] },
+        { "name": "Radicals and concepts", "ids": ["g-mc", "g-simp"] }
+      ]
+    }
+  ]
+}
