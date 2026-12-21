@@ -4,13 +4,87 @@
   "start": "u4",
   "units": [
     {
-      "id": "u4", "tab": "Unit 4", "name": "Pythagorean theorem & special right triangles", "word": "quiz",
+      "id": "u4",
+      "tab": "Unit 4",
+      "name": "Pythagorean theorem & special right triangles",
+      "word": "quiz",
       "source_docs": "Unit 4 Pythagorean Theorem and SRTs Quiz, Version A (70 points)",
-      "pts": { "g-chain": 16, "g-mc": 12, "g-word": 10, "g-grid": 8, "g-simp": 8, "g-pyth": 6, "g-4545": 6, "g-3060": 4 },
+      "pts": {
+        "g-chain": 16,
+        "g-mc": 12,
+        "g-word": 10,
+        "g-grid": 8,
+        "g-simp": 8,
+        "g-pyth": 6,
+        "g-4545": 6,
+        "g-3060": 4
+      },
       "groups": [
-        { "name": "Special right triangles", "ids": ["g-chain", "g-4545", "g-3060"] },
-        { "name": "Pythagorean theorem", "ids": ["g-word", "g-grid", "g-pyth"] },
-        { "name": "Radicals and concepts", "ids": ["g-mc", "g-simp"] }
+        {
+          "name": "Special right triangles",
+          "ids": [
+            "g-chain",
+            "g-4545",
+            "g-3060"
+          ]
+        },
+        {
+          "name": "Pythagorean theorem",
+          "ids": [
+            "g-word",
+            "g-grid",
+            "g-pyth"
+          ]
+        },
+        {
+          "name": "Radicals and concepts",
+          "ids": [
+            "g-mc",
+            "g-simp"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u6",
+      "tab": "Unit 6",
+      "name": "Parallel lines & transversals",
+      "word": "quiz",
+      "source_docs": "Unit 6 Transversals Quiz, version b (62 points; the written explanation, 4 points, and the Challenger page are not included)",
+      "pts": {
+        "g-vocab": 10,
+        "g-4lines": 10,
+        "g-tmc": 12,
+        "g-angeq": 8,
+        "g-trisum": 5,
+        "g-parq": 5,
+        "g-crook": 4,
+        "g-trap": 4
+      },
+      "groups": [
+        {
+          "name": "Angle relationships",
+          "ids": [
+            "g-vocab",
+            "g-4lines",
+            "g-angeq"
+          ]
+        },
+        {
+          "name": "Algebra with angles",
+          "ids": [
+            "g-trisum",
+            "g-parq",
+            "g-crook",
+            "g-trap"
+          ]
+        },
+        {
+          "name": "Multiple choice",
+          "ids": [
+            "g-tmc"
+          ]
+        }
       ]
     }
   ]
