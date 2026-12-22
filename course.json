@@ -1,8 +1,46 @@
 {
   "title": "Geometry Study Practice",
   "footer": "© Wayland High School",
-  "start": "u4",
+  "start": "u1",
   "units": [
+    {
+      "id": "u1",
+      "tab": "Unit 1",
+      "name": "Geometry basics: points, lines, angles & logic",
+      "word": "test",
+      "source_docs": "Unit 1 Test 2026 (52 points)",
+      "pts": {
+        "g-pairs": 11,
+        "g-wordbank": 10,
+        "g-cond": 9,
+        "g-diagram": 9,
+        "g-bisect": 7,
+        "g-midpt": 6
+      },
+      "groups": [
+        {
+          "name": "Algebra with angles & segments",
+          "ids": [
+            "g-pairs",
+            "g-bisect",
+            "g-midpt"
+          ]
+        },
+        {
+          "name": "Diagrams & vocabulary",
+          "ids": [
+            "g-wordbank",
+            "g-diagram"
+          ]
+        },
+        {
+          "name": "Logic",
+          "ids": [
+            "g-cond"
+          ]
+        }
+      ]
+    },
     {
       "id": "u4",
       "tab": "Unit 4",
